@@ -1,0 +1,60 @@
+[
+        {
+            "question_no": "Q1",
+            "question_type": "fill_up",
+            "question": "Which city do you live in?",
+            "options": []
+        },
+        {
+            "question_no": "Q2",
+            "question_type": "single_choice",
+            "question": "Which flavour appeals to you the most?",
+            "options": [
+                "Cinnamon",
+                "Banana",
+                "Vanilla",
+                "Strawberry"
+            ]
+        },
+        {
+            "question_no": "Q3",
+            "question_type": "scale",
+            "question": "How likely would you be to buy this drink at: Online or delivered to my home?",
+            "options": [
+                "Definitely would not",
+                "Probably would not",
+                "Might or might not",
+                "Probably would",
+                "Definitely would",
+                "Never shop there"
+            ]
+        },
+        {
+            "question_no": "Q4",
+            "question_type": "multi_select",
+            "question": "If you had any reservation about buying this drink, which would be your biggest?",
+            "options": [
+                "Burn risk",
+                "Spills or leaks",
+                "Heating takes too long",
+                "I would not trust that it works",
+                "Taste or quality",
+                "Price",
+                "Packaging waste or disposal",
+                "Sugar or calories",
+                "Ingredients or dairy",
+                "Other",
+                "No reservations"
+            ],
+            "max_response": 2
+        },
+        {
+            "question_no": "Q5",
+            "question_type": "yes_no",
+            "question": "Is your answer for Instant hot chocolate packet an estimate because you did not buy it in the last 30 days?",
+            "options": [
+                "Yes",
+                "No"
+            ]
+        }
+    ]

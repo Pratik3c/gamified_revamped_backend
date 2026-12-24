@@ -1,0 +1,182 @@
+# output from ccp
+
+{
+  "questions": [
+    {
+      "question_no": "Q1",
+      "question_type": "fill_up",
+      "question": "Which city do you live in?",
+      "options": [],
+      "next_potential_question": [
+        "Q3"
+      ]
+    },
+    {
+      "question_no": "Q2",
+      "question_type": "single_choice",
+      "question": "Which flavour appeals to you the most?",
+      "options": [
+        "Cinnamon",
+        "Banana",
+        "Vanilla",
+        "Strawberry"
+      ],
+      "next_potential_question": [
+        "Q4",
+        "Q3"
+      ]
+    },
+    {
+      "question_no": "Q3",
+      "question_type": "scale",
+      "question": "How likely would you be to buy this drink at: Online or delivered to my home?",
+      "options": [
+        "Definitely would not",
+        "Probably would not",
+        "Might or might not",
+        "Probably would",
+        "Definitely would",
+        "Never shop there"
+      ],
+      "next_potential_question": [
+        "Q4"
+      ]
+    },
+    {
+      "question_no": "Q4",
+      "question_type": "multi_select",
+      "question": "If you had any reservation about buying this drink, which would be your biggest?",
+      "options": [
+        "Burn risk",
+        "Spills or leaks",
+        "Heating takes too long",
+        "I would not trust that it works",
+        "Taste or quality",
+        "Price",
+        "Packaging waste or disposal",
+        "Sugar or calories",
+        "Ingredients or dairy",
+        "Other",
+        "No reservations"
+      ],
+      "max_response": 2,
+      "next_potential_question": [
+        "Q3",
+        "Q2"
+      ]
+    },
+    {
+      "question_no": "Q5",
+      "question_type": "yes_no",
+      "question": "Is your answer for Instant hot chocolate packet an estimate because you did not buy it in the last 30 days?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "next_potential_question": [
+        "Q4"
+      ]
+    }
+  ]
+}
+
+
+
+
+
+# output from backend to frontend
+
+{
+  "message": "Questionnaire processed successfully",
+  "total_questions": 5,
+  "sequence": [
+    "Q1",
+    "Q3",
+    "Q2",
+    "Q4",
+    "Q5"
+  ],
+  "questions": [
+    {
+      "question_no": "Q1",
+      "question_type": "fill_up",
+      "question": "Which city do you live in?",
+      "options": [],
+      "max_response": null,
+      "next_potential_question": [
+        "Q3"
+      ]
+    },
+    {
+      "question_no": "Q3",
+      "question_type": "scale",
+      "question": "How likely would you be to buy this drink at: Online or delivered to my home?",
+      "options": [
+        "Definitely would not",
+        "Probably would not",
+        "Might or might not",
+        "Probably would",
+        "Definitely would",
+        "Never shop there"
+      ],
+      "max_response": null,
+      "next_potential_question": [
+        "Q4",
+        "Q2"
+      ]
+    },
+    {
+      "question_no": "Q2",
+      "question_type": "single_choice",
+      "question": "Which flavour appeals to you the most?",
+      "options": [
+        "Cinnamon",
+        "Banana",
+        "Vanilla",
+        "Strawberry"
+      ],
+      "max_response": null,
+      "next_potential_question": [
+        "Q4",
+        "Q3"
+      ]
+    },
+    {
+      "question_no": "Q4",
+      "question_type": "multi_select",
+      "question": "If you had any reservation about buying this drink, which would be your biggest?",
+      "options": [
+        "Burn risk",
+        "Spills or leaks",
+        "Heating takes too long",
+        "I would not trust that it works",
+        "Taste or quality",
+        "Price",
+        "Packaging waste or disposal",
+        "Sugar or calories",
+        "Ingredients or dairy",
+        "Other",
+        "No reservations"
+      ],
+      "max_response": 2,
+      "next_potential_question": [
+        "Q3",
+        "Q2"
+      ]
+    },
+    {
+      "question_no": "Q5",
+      "question_type": "yes_no",
+      "question": "Is your answer for Instant hot chocolate packet an estimate because you did not buy it in the last 30 days?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "max_response": null,
+      "next_potential_question": [
+        "Q4",
+        "Q3"
+      ]
+    }
+  ]
+}
